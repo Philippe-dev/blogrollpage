@@ -1,6 +1,6 @@
 # Page de liens
 
-![Release 6.10](https://img.shields.io/badge/Release-6.10-b7d7ee)
+![Release 6.11](https://img.shields.io/badge/Release-6.11-b7d7ee)
 ![WTFPL License](https://img.shields.io/badge/License-WTFPL-a5cc52)
 ![Dotclear 2.40](https://img.shields.io/badge/Dotclear-2.40-137bbb)
 

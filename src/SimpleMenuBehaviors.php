@@ -16,7 +16,6 @@ namespace Dotclear\Plugin\blogrollpage;
 
 use ArrayObject;
 use Dotclear\App;
-use Dotclear\Helper\Html\Html;
 use Dotclear\Plugin\simpleMenu\MenuItemEdit;
 
 class SimpleMenuBehaviors
@@ -43,9 +42,9 @@ class SimpleMenuBehaviors
         if ($menuItemEdit->getType() === 'blogrollpage') {
             $menuItemEdit->setLabel(__('Blogroll page'));
             $menuItemEdit->setDescription(__('Show your blogroll on a dedicated page'));
-            $menuItemEdit->setUrl(Html::stripHostURL(App::blog()->url() . App::url()->getURLFor('blogrollpage')));
-
-            return '';
+            $menuItemEdit->setUrl($menuItemEdit->getUrl() . App::url()->getURLFor('blogrollpage'));
         }
+
+        return '';
     }
 }
