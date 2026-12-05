@@ -1,4 +1,5 @@
 <?php
+
 /**
  * @brief blogrollpage, a plugin for Dotclear 2
  *
