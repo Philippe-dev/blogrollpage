@@ -120,7 +120,11 @@ class Manage
             $page_title = __('Blogroll page');
         }
 
-        App::backend()->page()->openModule(My::name(), $head);
+        App::backend()->page()->openModule(
+            My::name(),
+            $head .
+                App::backend()->page()->jsConfirmClose('blogrollpage')
+        );
 
         echo App::backend()->page()->breadcrumb(
             [
